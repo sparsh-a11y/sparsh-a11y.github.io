@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>स्पर्श - screen reader se duniya</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, sans-serif; font-size: 20px; line-height: 1.7;
+         margin: 0; padding: 0; }
+  header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+  header { padding-top: 28px; }
+  h1 { font-size: 34px; margin: 0 0 6px; }
+  h2 { font-size: 26px; margin: 34px 0 8px; }
+  p, li { margin: 0 0 12px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { position: static; display: block; padding: 12px; background: #ffd54f; color: #000; }
+  nav ul { list-style: none; padding: 0; display: flex; gap: 16px; flex-wrap: wrap; }
+  nav a { font-weight: 700; }
+  a { color: #0b57d0; }
+  @media (prefers-color-scheme: dark) { a { color: #8ab4f8; } }
+  a:focus, button:focus { outline: 4px solid #ffb300; outline-offset: 3px; }
+  .card { border: 2px solid #888; border-radius: 12px; padding: 16px; margin: 16px 0; }
+  footer { padding: 30px 18px 50px; font-size: 17px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Seedha content par jao</a>
+
+<header>
+  <h1>स्पर्श</h1>
+  <p>Screen reader se duniya dekhne wale logon ke liye - Hindi mein, seedhi baat.</p>
+  <nav aria-label="Main menu">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="tips.html">Tips</a></li>
+      <li><a href="app.html">Mera app</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <h2>Yeh site kis liye hai</h2>
+  <p>Internet par screen reader ke baare mein bahut kuch hai - par lagbhag sab English mein. Hindi mein bahut kam.</p>
+  <p>Yahan main woh cheezein likhta hoon jo main khud roz use karta hoon: JAWS, TalkBack aur Jieshuo se phone aur computer chalane ke tareeke.</p>
+
+  <h2>Shuru kahan se karein</h2>
+  <div class="card">
+    <p><strong>Pehli baar aa rahe ho?</strong> <a href="tips.html">Tips wala page</a> kholo - wahan se shuru karo.</p>
+  </div>
+  <div class="card">
+    <p><strong>Translate app chahiye?</strong> <a href="app.html">Mera app</a> wala page dekho - woh maine khud banaya hai.</p>
+  </div>
+
+  <h2>Kya milega aage</h2>
+  <ul>
+    <li>Phone setup - pehli baar screen reader on karna</li>
+    <li>Roz ke kaam - message, call, bank, form</li>
+    <li>Computer - JAWS ke shortcuts</li>
+    <li>Chhoti apps jo main banata hoon</li>
+  </ul>
+</main>
+
+<footer>
+  <p>Banaya Aditya ne. Sawal ho to likho.</p>
+</footer>
+</body>
+</html>

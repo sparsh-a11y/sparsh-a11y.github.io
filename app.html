@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mera app - स्पर्श</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, sans-serif; font-size: 20px; line-height: 1.7; margin: 0; }
+  header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+  header { padding-top: 28px; }
+  h1 { font-size: 32px; margin: 0 0 6px; }
+  h2 { font-size: 26px; margin: 34px 0 8px; }
+  p, li { margin: 0 0 12px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { position: static; display: block; padding: 12px; background: #ffd54f; color: #000; }
+  nav ul { list-style: none; padding: 0; display: flex; gap: 16px; flex-wrap: wrap; }
+  nav a { font-weight: 700; }
+  a { color: #0b57d0; }
+  @media (prefers-color-scheme: dark) { a { color: #8ab4f8; } }
+  a:focus { outline: 4px solid #ffb300; outline-offset: 3px; }
+  footer { padding: 30px 18px 50px; font-size: 17px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Seedha content par jao</a>
+
+<header>
+  <h1>Mera app</h1>
+  <nav aria-label="Main menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="tips.html">Tips</a></li>
+      <li><a href="app.html" aria-current="page">Mera app</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <h2>Translate Tool</h2>
+  <p>Yeh meri pehli app hai. Isme text likho, language chuno, aur translation turant mil jati hai. Hindi, English, Urdu, Bengali samet 19 languages.</p>
+
+  <h2>Kya khaas hai</h2>
+  <ul>
+    <li>Do service ka choice - behtar quality ya sirf privacy.</li>
+    <li>Auto detect - language khud pehchan leta hai.</li>
+    <li>Bada font aur bade buttons - screen reader ke liye banaya gaya.</li>
+    <li>Copy aur Share button.</li>
+  </ul>
+
+  <h2>Ek zaroori baat</h2>
+  <p>Jo text aap translate karte ho, woh service ke server par jaata hai. Password, OTP ya bank detail translate mat karo.</p>
+  <p>MyMemory wala option public translation memory hai - usme aapka text unke archive mein ja sakta hai. Private cheez ke liye behtar quality wala option chuno, ya mujhse pooch lo.</p>
+</main>
+
+<footer>
+  <p>App ka download link jald hi yahan aayega.</p>
+</footer>
+</body>
+</html>
